@@ -1,0 +1,42 @@
+body {
+  font-family: 'Courier New', monospace;
+  background-color: #f9f9f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  border: 2px solid #333;
+  border-radius: 15px;
+  padding: 30px;
+  text-align: center;
+  width: 300px;
+  background-color: white;
+}
+
+.timer {
+  font-size: 24px;
+  margin: 20px 0;
+}
+
+.buttons button {
+  margin: 5px;
+  padding: 8px 12px;
+  border: 1px solid #333;
+  border-radius: 5px;
+  background-color: #eaeaea;
+  cursor: pointer;
+}
+
+.buttons button:hover {
+  background-color: #dcdcdc;
+}
+
+.laps-box {
+  border: 1px solid #333;
+  border-radius: 10px;
+  height: 100px;
+  margin-top: 10px;
+}
